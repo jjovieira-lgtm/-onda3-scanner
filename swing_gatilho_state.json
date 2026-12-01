@@ -1,51 +1,11 @@
 {
- "week": "2026-11-23",
- "generated": "2026-11-27T18:49:35.961180-03:00",
+ "week": "2026-11-30",
+ "generated": "2026-12-01T00:35:27.980678-03:00",
  "signals": {
-  "BBSE3|2026-11-27 16:30|ALTA": {
-   "first_seen": "2026-11-27 18:49",
-   "b1": false,
-   "b2": false
-  },
-  "NATU3|2026-11-27 15:00|ALTA": {
-   "first_seen": "2026-11-27 18:49",
-   "b1": false,
-   "b2": false
-  },
-  "PRIO3|2026-11-27 13:00|ALTA": {
-   "first_seen": "2026-11-27 18:49",
-   "b1": false,
-   "b2": false
-  },
-  "USIM5|2026-11-25 15:30|BAIXA": {
-   "first_seen": "2026-11-25 19:09",
-   "b1": false,
-   "b2": false
-  },
-  "WEGE3|2026-11-24 16:30|BAIXA": {
-   "first_seen": "2026-11-24 19:55",
+  "USIM5|2026-11-30 14:00|ALTA": {
+   "first_seen": "2026-12-01 00:35",
    "b1": true,
-   "b2": false
-  },
-  "PRIO3|2026-11-24 12:30|BAIXA": {
-   "first_seen": "2026-11-24 19:55",
-   "b1": false,
-   "b2": false
-  },
-  "DIRR3|2026-11-23 12:30|BAIXA": {
-   "first_seen": "2026-11-23 21:36",
-   "b1": false,
-   "b2": false
-  },
-  "BBAS3|2026-11-23 11:00|BAIXA": {
-   "first_seen": "2026-11-23 21:36",
-   "b1": false,
-   "b2": false
-  },
-  "GGBR4|2026-11-23 11:00|ALTA": {
-   "first_seen": "2026-11-23 21:36",
-   "b1": true,
-   "b2": false
+   "b2": true
   }
  }
 }
