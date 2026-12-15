@@ -1,96 +1,11 @@
 {
- "week": "2026-12-07",
- "generated": "2026-12-12T03:22:43.253472-03:00",
+ "week": "2026-12-14",
+ "generated": "2026-12-15T07:36:00.050579-03:00",
  "signals": {
-  "RDOR3|2026-12-11 11:30|BAIXA": {
-   "first_seen": "2026-12-12 03:22",
+  "ABEV3|2026-12-14 14:30|BAIXA": {
+   "first_seen": "2026-12-15 07:36",
    "b1": false,
    "b2": false
-  },
-  "ITUB4|2026-12-11 10:30|BAIXA": {
-   "first_seen": "2026-12-12 03:22",
-   "b1": false,
-   "b2": false
-  },
-  "VALE3|2026-12-11 10:30|BAIXA": {
-   "first_seen": "2026-12-12 03:22",
-   "b1": false,
-   "b2": false
-  },
-  "BBDC4|2026-12-10 10:30|BAIXA": {
-   "first_seen": "2026-12-11 03:25",
-   "b1": false,
-   "b2": false
-  },
-  "DIRR3|2026-12-10 10:30|BAIXA": {
-   "first_seen": "2026-12-11 03:25",
-   "b1": false,
-   "b2": false
-  },
-  "BBSE3|2026-12-09 15:30|BAIXA": {
-   "first_seen": "2026-12-10 00:57",
-   "b1": false,
-   "b2": false
-  },
-  "CSAN3|2026-12-09 10:00|BAIXA": {
-   "first_seen": "2026-12-10 00:57",
-   "b1": true,
-   "b2": true
-  },
-  "MULT3|2026-12-07 16:00|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "VALE3|2026-12-07 14:00|ALTA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": false,
-   "b2": false
-  },
-  "CYRE3|2026-12-07 12:30|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "ASAI3|2026-12-07 12:00|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "AXIA3|2026-12-07 12:00|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "EQTL3|2026-12-07 12:00|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "SBSP3|2026-12-07 12:00|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "B3SA3|2026-12-07 11:30|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "LREN3|2026-12-07 11:30|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "MOVI3|2026-12-07 11:30|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
-  },
-  "MGLU3|2026-12-07 10:30|BAIXA": {
-   "first_seen": "2026-12-07 23:48",
-   "b1": true,
-   "b2": true
   }
  }
 }
