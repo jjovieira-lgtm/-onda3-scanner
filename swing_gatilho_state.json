@@ -1,15 +1,30 @@
 {
  "week": "2026-12-28",
- "generated": "2026-12-28T20:12:32.030386-03:00",
+ "generated": "2026-12-29T17:38:37.744486-03:00",
  "signals": {
-  "RDOR3|2026-12-28 17:00|ALTA": {
-   "first_seen": "2026-12-28 20:12",
+  "SUZB3|2026-12-29 15:30|ALTA": {
+   "first_seen": "2026-12-29 17:38",
+   "b1": false,
+   "b2": false
+  },
+  "MOVI3|2026-12-29 13:30|BAIXA": {
+   "first_seen": "2026-12-29 17:38",
+   "b1": true,
+   "b2": false
+  },
+  "EMBJ3|2026-12-29 10:30|ALTA": {
+   "first_seen": "2026-12-29 17:38",
+   "b1": false,
+   "b2": false
+  },
+  "RDOR3|2026-12-29 10:00|ALTA": {
+   "first_seen": "2026-12-29 17:38",
    "b1": false,
    "b2": false
   },
   "GGBR4|2026-12-28 10:30|ALTA": {
    "first_seen": "2026-12-28 20:12",
-   "b1": false,
+   "b1": true,
    "b2": false
   },
   "BEEF3|2026-12-28 10:00|BAIXA": {
